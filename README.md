@@ -22,8 +22,8 @@
 
 | Browser | Get it |
 | --- | --- |
-| **Firefox** | [BTRoblox² on Firefox Add-ons](https://addons.mozilla.org/firefox/search/?q=BTRoblox%C2%B2) |
-| **Chrome** (and Edge, Brave and other Chromium browsers) | [BTRoblox² on the Chrome Web Store](https://chromewebstore.google.com/search/BTRoblox%C2%B2) |
+| **Firefox** | [BTRoblox² on Firefox Add-ons](https://addons.mozilla.org/en-US/firefox/addon/btroblox-making-roblox-better/) |
+| **Chrome** (and Edge, Brave and other Chromium browsers) | [BTRoblox² on the Chrome Web Store](https://chromewebstore.google.com/detail/cafjdkaphcmbgdmkdilhlpdkhogmdfpj) |
 
 After installing, open Roblox and click the BTRoblox² toolbar button to open the settings window. Every feature below can be switched on or off there.
 
